@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Your session has expired. Log in again — we saved Tuesday's blank draft, "
-    "so the last three hours were just a rehearsal."
+    "Your session has expired. Log in again. We saved your draft — the blank "
+    "one, from Tuesday. Three hours, one perfect ending: also blank."
 )
 
 
